@@ -1,0 +1,16 @@
+{
+  "produtos": [
+    {
+      "nome": "Curso de Angular",
+      "validade": "2024-12-31",
+      "precoProduto": 550.54,
+      "id": 1
+    },
+    {
+      "nome": "Curso de Ionic",
+      "validade": "2021-12-31",
+      "precoProduto": 253.12,
+      "id": 2
+    }
+  ]
+}
